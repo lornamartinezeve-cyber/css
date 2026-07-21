@@ -1,0 +1,30 @@
+..fotos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.foto {
+  height: 120px;
+  background-color: #270664;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* Pantallas de 900px o menos */
+@media (max-width: 900px) {
+  .fotos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Pantallas de 600px o menos */
+@media (max-width: 600px) {
+  .fotos {
+    grid-template-columns: 1fr;
+  }
+}
